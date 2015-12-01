@@ -1,7 +1,14 @@
-##Create docker
+##Create user
+
+````
+curl -H 'Content-Type: application/json' -X POST -d '{"user":{"password":"PASSWORD","userID":"USERID"}}' 'http://213.140.209.117:1002/api/delta/register/' -v
+````
+ - get the uuid of the user and change for the next command sample (`http://213.140.209.117:1002/api/app/account/99ab397a-1047-4b47-b8b7-c8524c3eb882`)
 
 ##push video video
 
 ````
- curl --request POST --form file=@/home/dbourasseau/1.mp4 http://213.140.209.117:1001/api/delta/47bf62e1-b2f0-4f92-9bd8-014176034b0f
+curl --request POST --form file=@/home/dbourasseau/1.mp4 http://213.140.209.117:1002/api/delta/99ab397a-1047-4b47-b8b7-c8524c3eb882 -v
 ````
+ - get the link of mpd link this link `http://213.140.209.117:1002/api/delta/DMPD/213.140.209.117/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd`
+ - edit the port of this link to use a other EHG `http://213.140.209.117:1005/api/delta/DMPD/213.140.209.117/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd`
