@@ -17,5 +17,5 @@ and address in the url `http://213.140.209.117:1005/api/delta/DMPD/192.168.10.2/
 ## get the mpd
 
 ```
-wget http://213.140.209.117:1002/api/delta/DMPD/213.140.209.117/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd
+wget http://213.140.209.117:1005/api/delta/DMPD/192.168.10.2/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd
 ```
