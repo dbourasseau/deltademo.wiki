@@ -14,10 +14,10 @@ curl --request POST --form file=@/home/dbourasseau/1.mp4 http://213.140.209.117:
 ````
  - get the link of mpd link this link `http://213.140.209.117:1002/api/delta/DMPD/213.140.209.117/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd`
 
-_here EHG5 will consume_
+_here EHG5 will consume_ `:100X` , **X** the number of the EHG
  - edit the port of this link to use a other EHG `http://`**213.140.209.117:1005**`/api/delta/DMPD/213.140.209.117/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd`
 
-_Here EHG2 is the origin of the data_
+_Here EHG2 is the origin of the data_ `192.168.10.X`, **X** the number of theEHG
  - and address in the url `http://213.140.209.117:1005/api/delta/DMPD/`**192.168.10.2**`/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd`
 
 ## get the mpd
