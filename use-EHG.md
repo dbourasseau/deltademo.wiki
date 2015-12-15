@@ -22,3 +22,5 @@ curl --request POST --form file=@/home/dbourasseau/1.mp4 http://213.140.209.117:
 ```
 wget http://213.140.209.117:1005/api/delta/DMPD/192.168.10.2/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd
 ```
+
+## Consume MPD
