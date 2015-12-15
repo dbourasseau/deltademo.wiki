@@ -7,6 +7,8 @@ curl -H 'Content-Type: application/json' -X POST -d '{"user":{"password":"PASSWO
 
 ##push video video
 
+
+It takes a long time to be encoded because the EHGs are not powerful. Thank you to take a video less than 1min (which should take 30 minutes to be encoded).
 ````
 curl --request POST --form file=@/home/dbourasseau/1.mp4 http://213.140.209.117:1002/api/delta/99ab397a-1047-4b47-b8b7-c8524c3eb882 -v
 ````
