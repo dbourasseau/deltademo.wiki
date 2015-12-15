@@ -13,8 +13,10 @@ _It takes a long time to be encoded because the EHGs are not powerful. Thank you
 curl --request POST --form file=@/home/dbourasseau/1.mp4 http://213.140.209.117:1002/api/delta/99ab397a-1047-4b47-b8b7-c8524c3eb882 -v
 ````
  - get the link of mpd link this link `http://213.140.209.117:1002/api/delta/DMPD/213.140.209.117/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd`
+
 _here EHG5 will consume_
  - edit the port of this link to use a other EHG `http://`**213.140.209.117:1005**`/api/delta/DMPD/213.140.209.117/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd`
+
 _Here EHG2 is the origin of the data_
  - and address in the url `http://213.140.209.117:1005/api/delta/DMPD/`**192.168.10.2**`/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd`
 
