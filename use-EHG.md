@@ -5,7 +5,9 @@ To run tests and demo as a client, you need to:
 1 - Create a user on a local EHG
 
 2 - Push some content to the local EHG 
+
 3 - Retrieve the Media Presentation Description (MPD) file from the local EHG to consume the MPD
+
 4 - Consume the content
 
 You can also act as another client (DASH client 2 on the figure) within the remote-EHG network by requesting the remote-EHG for a MPD file related to the previously uploaded content (on local EHG). Then, by consuming the content with this MPD file, remote EHG will act as a proxy and will cache the content.
