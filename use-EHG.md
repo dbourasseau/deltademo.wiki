@@ -5,6 +5,7 @@ To run tests and demo as a client, you need to:
 1 - Create a user on a local EHG
 2 - Push some content to the local EHG 
 3 - Retrieve the Media Presentation Description (MPD) file from the local EHG to consume the MPD
+4 - Consume the content
 
 You can also act as another client (DASH client 2 on the figure) within the remote-EHG network by requesting the remote-EHG for a MPD file related to the previously uploaded content (on local EHG). Then, by consuming the content with this MPD file, remote EHG will act as a proxy and will cache the content.
 
@@ -36,21 +37,12 @@ In order for a client to request the content, you first need to identify which l
 You can then create the MPD URL accordingly.
 `http://LOCAL_EHG_IP:LOCAL_EHG_PORT/api/delta/DMPD/ORIGINAL_EHG_IP/ORIGINALEHG_PORT/UUID/CONTENT_NB/playlist.mpd`
 
-For example, `http://213.140.209.117:1005/api/delta/DMPD/192.168.10.2/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd` to create and retrieve a MPD from the EHG 5 (port 100**5**) related to a content originally pushed on EHG 2 (192.168.10.**2**)
+For example, perform the following HTTP GET request to create and retrieve a MPD from the EHG 5 (port 100**5**) related to a content originally pushed on EHG 2 (192.168.10.**2**)
+`http://213.140.209.117:1005/api/delta/DMPD/192.168.10.2/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd` 
 
-http://213.140.209.117:1002/api/delta/DMPD/213.140.209.117/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd
-_here EHG5 will consume_ `:100X` , **X** the number of the EHG
- - edit the port of this link to use a other EHG `http://`**213.140.209.117:1005**`/api/delta/DMPD/213.140.209.117/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd`
+The created MPD file will point at several other EHGs that previously cached the content, and at the original EHG (the one originally hosting the content)
 
-_Here EHG2 is the origin of the data_ `192.168.10.X`, **X** the number of theEHG
- - and address in the url `http://213.140.209.117:1005/api/delta/DMPD/`**192.168.10.2**`/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd`
+## 4 - Consume MPD
+Copy the created MPD URL (from step 3) in the DASH-IF reference client and play the video 
 
-## get the mpd
-_from EHG2 to EHG5_
-
-```
-wget http://213.140.209.117:1005/api/delta/DMPD/192.168.10.2/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd
-```
-
-## Consume MPD
-past your mpd here http://dashif.org/reference/players/javascript/v1.5.1/samples/dash-if-reference-player/index.html
+DASH-IF reference client version 1.4.0 available in the following URL : http://dashif.org/reference/players/javascript/1.4.0/samples/dash-if-reference-player/index.html
