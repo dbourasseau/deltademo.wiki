@@ -44,5 +44,6 @@ The created MPD file will point at several other EHGs that previously cached the
 
 ## 4 - Consume MPD
 Copy the created MPD URL (from step 3) in the DASH-IF reference client in google chrome and play the video.
+The DASH client will requests the local EHG for content segments. The local EHG will perform the HTTP requests to the there HEG on behalf of the client and will serve the dash content segments to the client. The local EHG will also cache some of the content segments.
 
 DASH-IF reference client version 1.4.0 available in the following URL : http://dashif.org/reference/players/javascript/1.4.0/samples/dash-if-reference-player/index.html
