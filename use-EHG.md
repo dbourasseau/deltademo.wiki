@@ -21,7 +21,7 @@ In this case, **99ab397a-1047-4b47-b8b7-c8524c3eb882** is the created UUID.
 
 ## 2 - Push a video on a EHG
 
-Here is the curl command line to upload a content and have it transcode and DASH formatted on the EHG.
+Here is the curl command line to upload a content on EHG 2 (port 100**2**) and have it transcode and DASH formatted on the EHG.
 ````
 curl --request POST --form file=@/home/dbourasseau/1.mp4 http://213.140.209.117:1002/api/delta/99ab397a-1047-4b47-b8b7-c8524c3eb882 -v
 ````
@@ -36,7 +36,7 @@ In order for a client to request the content, you first need to identify which l
 You can then create the MPD URL accordingly.
 `http://LOCAL_EHG_IP:LOCAL_EHG_PORT/api/delta/DMPD/ORIGINAL_EHG_IP/ORIGINALEHG_PORT/UUID/CONTENT_NB/playlist.mpd`
 
-For example, `http://213.140.209.117:1005/api/delta/DMPD/`192.168.10.2`/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd` to create and retrieve a MPD from the EHG 5 (port 100**5**) related to a content originally pushed on EHG 2 (192.168.10.**2**)
+For example, `http://213.140.209.117:1005/api/delta/DMPD/192.168.10.2/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd` to create and retrieve a MPD from the EHG 5 (port 100**5**) related to a content originally pushed on EHG 2 (192.168.10.**2**)
 
 http://213.140.209.117:1002/api/delta/DMPD/213.140.209.117/9998/99ab397a-1047-4b47-b8b7-c8524c3eb882/2/playlist.mpd
 _here EHG5 will consume_ `:100X` , **X** the number of the EHG
