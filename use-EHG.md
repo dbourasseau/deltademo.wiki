@@ -3,6 +3,7 @@ The EHGs interfaces are summed up in the following figure
 
 To run tests and demo as a client, you need to:
 1 - Create a user on a local EHG
+
 2 - Push some content to the local EHG 
 3 - Retrieve the Media Presentation Description (MPD) file from the local EHG to consume the MPD
 4 - Consume the content
